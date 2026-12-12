@@ -1,0 +1,24 @@
+pattern,category,direction
+# Regex (case-insensitive) matched against the description; the first matching row wins
+# direction: in = money in only; out = money out only; any = either
+# Put specific rules (e.g. bank charges) above general ones (e.g. transfers)
+\bcharges?\b|commission|e-?levy|sms alert|\bcot\b|maintenance fee|transfer fee|stamp duty,Bank & MoMo charges,any
+\bpta\b|\bdues\b,PTA & levies income,in
+school ?fees?|\bfees?\b|tuition|fees? pay|admission|registration fee|term fee,Fee income,in
+feeding|canteen|\bmeals?\b,Feeding income,in
+transport|bus fee,Transport income,in
+\bgrant\b|donation|sadaqah|zakat|waqf|sponsor,Grants & donations (check if restricted),in
+interest (credit|earned)|int\.? ?cr,Interest income,in
+salar|payroll|wages,Payroll (net pay),out
+ssnit|tier ?2|pension|provident,SSNIT & pensions,out
+\bpaye\b|\bgra\b|domestic tax|withholding|\bwht\b|\bvat\b,Taxes (PAYE/WHT/VAT),out
+\becg\b|electricity|prepaid|gwcl|water|utility,Utilities,out
+mtn data|internet|broadband|wifi|airtime|\bdata bundle,Internet & telecoms,out
+\brent\b|\blease\b,Rent,out
+\bfuel\b|goil|\bshell\b|total ?energies|star oil,Fuel & transport costs,out
+\bbooks?\b|stationer|printing|\bexams?\b|waec,Teaching & exam materials,out
+\bfood\b|provisions?|market|\brice\b|gas refill|\blpg\b,Feeding costs,out
+repair|maintenance|plumb|electrician|carpent,Repairs & maintenance,out
+\bloan\b|overdraft|repayment,Loan repayments,out
+\batm\b|cash withdrawal|cash wdl,Cash withdrawals (needs support),out
+transfer|\btrf\b|\btfr\b,Internal transfer (check),any

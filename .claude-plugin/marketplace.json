@@ -40,8 +40,7 @@
         "./skills/web-artifacts-builder",
         "./skills/webapp-testing"
       ]
-    }
-    ,
+    },
     {
       "name": "claude-api",
       "description": "Claude API and SDK documentation skill for building LLM-powered applications",
@@ -67,6 +66,15 @@
       "strict": false,
       "skills": [
         "./skills/discernment-nudge"
+      ]
+    },
+    {
+      "name": "itqan-cfo",
+      "description": "CFO agent for ITQAN, an education institution in Ghana: fee collection, cash forecasting, budgets, payroll statutory obligations and board finance packs",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/itqan-cfo"
       ]
     }
   ]

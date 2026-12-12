@@ -1,0 +1,25 @@
+{
+  "_note": "Copy to config.json in ITQAN's finance folder and edit. Tax figures are last-known values compiled Dec 2026; VERIFY with GRA/SSNIT before relying on them.",
+  "currency": "GHS",
+  "date_dayfirst": true,
+  "materiality": {"pct": 0.10, "abs": 5000},
+  "minimum_cash_buffer": 0,
+  "ssnit": {"employer_rate": 0.13, "employee_rate": 0.055, "due_day_next_month": 14},
+  "paye": {"due_day_next_month": 15},
+  "paye_monthly_bands_last_known_2024": [
+    [490, 0.0], [110, 0.05], [130, 0.10], [3166.67, 0.175],
+    [16000, 0.25], [30520, 0.30], [null, 0.35]
+  ],
+  "wht_rates_resident": {"goods": 0.03, "works": 0.05, "services": 0.075},
+  "recurring": [
+    {"name": "Net salaries", "amount": -0, "day_of_month": 25, "_hint": "net pay; set amount"},
+    {"name": "SSNIT (employer + employee)", "amount": -0, "day_of_month": 14},
+    {"name": "PAYE", "amount": -0, "day_of_month": 15},
+    {"name": "Rent", "amount": -0, "day_of_month": 1},
+    {"name": "Utilities", "amount": -0, "day_of_month": 10}
+  ],
+  "collection_probability_by_bucket": {
+    "current": 0.85, "1-30": 0.65, "31-60": 0.45, "61-90": 0.25, "90+": 0.10
+  },
+  "arrears_collection_weeks": 8
+}
