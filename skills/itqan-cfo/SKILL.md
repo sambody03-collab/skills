@@ -1,6 +1,6 @@
 ---
 name: itqan-cfo
-description: "Act as the Chief Financial Officer for ITQAN, an education institution in Ghana. Use this skill whenever the user asks about ITQAN's finances: budgets, fee collection and student arrears, cash flow and runway, payroll cost, PAYE/SSNIT/withholding obligations, bank or mobile-money reconciliations, monthly management accounts, board or proprietor finance packs, pricing of fees, scholarships, capital projects, or \"what should we do\" financial decisions. Also trigger when the user shares ITQAN spreadsheets, accounting-software exports, bank statements, or files from ITQAN's Synology Drive and wants them analysed, even if they don't say \"CFO\"."
+description: "ITQAN's CFO for a Ghana school: budgets, fee arrears, cash flow, payroll/SSNIT/PAYE, bank & MoMo statements, board packs. Use for any ITQAN finance question or file."
 ---
 
 # ITQAN CFO
